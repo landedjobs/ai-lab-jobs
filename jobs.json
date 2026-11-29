@@ -26,6 +26,33 @@
     ]
   },
   {
+    "dedupeKey": "job:5f68bde5-b881-4472-acc6-332a147f4a38",
+    "companyId": "company_1411e994b70efbb47875c9e3174a2954",
+    "company": "NVIDIA",
+    "companyDomain": "nvidia.com",
+    "role": "AI Infrastructure Engineer - NVIS",
+    "applyUrl": "https://go.landed.jobs/569u8pc",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "node",
+      "Python",
+      "Grafana"
+    ],
+    "posted": "2026-11-26T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$4.9T valuation"
+    ]
+  },
+  {
     "dedupeKey": "job:e2d3073d-83af-4d9c-b2e4-4980573d7fb6",
     "companyId": "company_35c950f8cc62e891728aff2c5bca0931",
     "company": "Thinking Machines Lab",
@@ -127,6 +154,113 @@
     "companyBadges": [
       "TrueUp Hot 200",
       "$852B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:0250fe9d-5daf-4f44-bb48-b34c3d4a1fa3",
+    "companyId": "company_1411e994b70efbb47875c9e3174a2954",
+    "company": "NVIDIA",
+    "companyDomain": "nvidia.com",
+    "role": "Senior AI Research Engineer, Agentic Systems Intelligence",
+    "applyUrl": "https://go.landed.jobs/wnbseeb",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Santa Clara, CA",
+      "Austin, TX",
+      "Redmond, WA"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "research_science",
+    "level": "senior",
+    "skills": [
+      "Agentic Systems",
+      "Python",
+      "Rust",
+      "LLM",
+      "vLLM"
+    ],
+    "posted": "2026-11-25T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$4.9T valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:03c31212-d965-43c9-9363-d201a521912a",
+    "companyId": "company_1411e994b70efbb47875c9e3174a2954",
+    "company": "NVIDIA",
+    "companyDomain": "nvidia.com",
+    "role": "MLOps Senior Lead Engineer",
+    "applyUrl": "https://go.landed.jobs/r88xk9b",
+    "location": "Santa Clara, CA · Seattle, WA",
+    "locations": [
+      "Santa Clara, CA",
+      "Seattle, WA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "staff",
+    "skills": [
+      "distributed training",
+      "Kubernetes",
+      "Docker",
+      "PyTorch",
+      "observability"
+    ],
+    "posted": "2026-11-25T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$4.9T valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:0808b442-4b6a-4975-99c0-368ee5363318",
+    "companyId": "company_1411e994b70efbb47875c9e3174a2954",
+    "company": "NVIDIA",
+    "companyDomain": "nvidia.com",
+    "role": "Senior System Software Engineer - AV Platform",
+    "applyUrl": "https://go.landed.jobs/j23h9we",
+    "location": "Santa Clara, CA",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-11-25T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$4.9T valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:09578e52-bced-4443-ad1d-c8fe7ff25097",
+    "companyId": "company_1411e994b70efbb47875c9e3174a2954",
+    "company": "NVIDIA",
+    "companyDomain": "nvidia.com",
+    "role": "System Software Engineer - Tegra",
+    "applyUrl": "https://go.landed.jobs/u4n2hmb",
+    "location": "Santa Clara, CA",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "mid",
+    "skills": [],
+    "posted": "2026-11-25T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$4.9T valuation"
     ]
   },
   {
@@ -1904,28 +2038,31 @@
     ]
   },
   {
-    "dedupeKey": "job:facbd7b8-c70f-48b1-8447-13f7ddd943a5",
+    "dedupeKey": "job:c8dba9aa-7d98-4af6-bb3a-0bd1a7fe0ab6",
     "companyId": "company_e2d214894af79bc48397ee7d0a069db1",
     "company": "ElevenLabs",
     "companyDomain": "elevenlabs.io",
-    "role": "Full-Stack Engineer - Productions",
-    "applyUrl": "https://go.landed.jobs/yeuat6w",
-    "location": "🌐 Remote (Croatia, Poland, Sweden +2)",
+    "role": "Mobile Engineer - ElevenMusic",
+    "applyUrl": "https://go.landed.jobs/bdxwbam",
+    "location": "🌐 Remote (Croatia, Hungary, Poland +2)",
     "locations": [
       "Croatia",
+      "Hungary",
       "Poland",
       "Sweden",
-      "UK",
-      "Amsterdam, Netherlands"
+      "UK"
     ],
     "remote": "remote",
     "region": "remote",
     "family": "software_engineering",
-    "level": "senior",
+    "level": "",
     "skills": [
-      "Rust"
+      "Kotlin",
+      "Swift",
+      "React",
+      "React Native"
     ],
-    "posted": "2026-11-02T11:58:53.345Z",
+    "posted": "2026-11-02T11:27:20.294Z",
     "companyTier": "A",
     "companyBadges": [
       "TrueUp Hot 200",
@@ -2005,6 +2142,40 @@
     "companyTier": "B",
     "companyBadges": [
       "$1B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:326c69bd-1f61-43e7-a105-ec0e95298bd8",
+    "companyId": "company_23034e44fe890ce6816185a58ba8b31b",
+    "company": "Cerebras Systems",
+    "companyDomain": "cerebras.net",
+    "role": "Senior Detection and Response Engineer",
+    "applyUrl": "https://go.landed.jobs/cdadznn",
+    "location": "Sunnyvale, CA",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "security",
+    "level": "senior",
+    "skills": [
+      "security telemetry pipelines",
+      "AWS",
+      "Azure",
+      "GCP",
+      "IAM",
+      "networking",
+      "logging/auditing",
+      "event/log pipelines",
+      "infrastructure as code",
+      "Pulumi",
+      "CI/CD"
+    ],
+    "posted": "2026-11-23T19:22:59.788Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Series G"
     ]
   },
   {
@@ -2347,34 +2518,6 @@
     ]
   },
   {
-    "dedupeKey": "job:955090f1-26a3-4dab-917b-26b6fb2bc583",
-    "companyId": "company_23034e44fe890ce6816185a58ba8b31b",
-    "company": "Cerebras Systems",
-    "companyDomain": "cerebras.net",
-    "role": "Senior Software Engineer, ML API – AI Inference",
-    "applyUrl": "https://go.landed.jobs/n8ufv8h",
-    "location": "Toronto, Canada · Sunnyvale, CA",
-    "locations": [
-      "Toronto, Canada",
-      "Sunnyvale, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "senior",
-    "skills": [
-      "API design",
-      "distributed systems",
-      "model serving",
-      "gRPC"
-    ],
-    "posted": "2026-10-27T19:51:12.823Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Series G"
-    ]
-  },
-  {
     "dedupeKey": "job:50061978-df12-46be-829a-d122d854c604",
     "companyId": "company_521e263ce8a1d78e57fc869b303b174a",
     "company": "xAI",
@@ -2580,6 +2723,34 @@
     "companyTier": "C",
     "companyBadges": [
       "Series E"
+    ]
+  },
+  {
+    "dedupeKey": "job:955090f1-26a3-4dab-917b-26b6fb2bc583",
+    "companyId": "company_23034e44fe890ce6816185a58ba8b31b",
+    "company": "Cerebras Systems",
+    "companyDomain": "cerebras.net",
+    "role": "Senior Software Engineer, ML API – AI Inference",
+    "applyUrl": "https://go.landed.jobs/n8ufv8h",
+    "location": "Toronto, Canada · Sunnyvale, CA",
+    "locations": [
+      "Toronto, Canada",
+      "Sunnyvale, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "senior",
+    "skills": [
+      "API design",
+      "distributed systems",
+      "model serving",
+      "gRPC"
+    ],
+    "posted": "2026-10-27T19:51:12.823Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Series G"
     ]
   },
   {
@@ -2834,34 +3005,6 @@
     ]
   },
   {
-    "dedupeKey": "job:de277464-e486-4e79-8a74-9c0f98901792",
-    "companyId": "company_23034e44fe890ce6816185a58ba8b31b",
-    "company": "Cerebras Systems",
-    "companyDomain": "cerebras.net",
-    "role": "Cloud Infrastructure Engineer",
-    "applyUrl": "https://go.landed.jobs/44zyvmx",
-    "location": "Sunnyvale, CA",
-    "locations": [
-      "Sunnyvale, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "AWS",
-      "Terraform",
-      "Python",
-      "Go",
-      "Kubernetes"
-    ],
-    "posted": "2026-10-21T21:14:22.711Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Series G"
-    ]
-  },
-  {
     "dedupeKey": "job:d4b1bab4-425d-410d-af64-f60f91f73edb",
     "companyId": "company_9b878f9baa905a12f9fc76a14cc356a0",
     "company": "RunwayML",
@@ -2919,543 +3062,5 @@
       "YC S16",
       "$29B valuation"
     ]
-  },
-  {
-    "dedupeKey": "job:c4548867-d3e9-4900-842c-ff3017856640",
-    "companyId": "company_42a8f1d1188c17e31fe4eb6100983cc5",
-    "company": "Modal",
-    "companyDomain": "modal.com",
-    "role": "Head of IT",
-    "applyUrl": "https://go.landed.jobs/s07h163",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "security",
-    "level": "director",
-    "skills": [
-      "identity and access",
-      "devices",
-      "internal systems",
-      "SaaS applications",
-      "IT operations",
-      "APIs",
-      "scripting",
-      "automation",
-      "system integrations",
-      "employee lifecycle and access-management workflows"
-    ],
-    "posted": "2026-10-15T16:40:03.098Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$4.7B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:c7a8fa1f-352f-4032-bf2f-793d5b8c405a",
-    "companyId": "company_5f161b35abf21cd7051885f80ec5ddda",
-    "company": "Groq",
-    "companyDomain": "groq.com",
-    "role": "Staff/Sr. Staff Platform Engineer, Kubernetes Infrastructure (GroqMetal)",
-    "applyUrl": "https://go.landed.jobs/r1c379m",
-    "location": "San Francisco, CA +2",
-    "locations": [
-      "San Francisco, CA",
-      "New York City, NY",
-      "Dallas, TX"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "staff",
-    "skills": [
-      "Kubernetes",
-      "operators/controllers",
-      "CRDs",
-      "admission control",
-      "node lifecycle",
-      "cluster services",
-      "distributed-systems",
-      "CI/CD",
-      "observability",
-      "Codex",
-      "Claude Code",
-      "GPU clusters"
-    ],
-    "posted": "2026-10-14T21:19:28.369Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series E"
-    ]
-  },
-  {
-    "dedupeKey": "job:99c33b99-e85b-4308-931c-a7783fe1691b",
-    "companyId": "company_42a8f1d1188c17e31fe4eb6100983cc5",
-    "company": "Modal",
-    "companyDomain": "modal.com",
-    "role": "GTM Engineer - Data Platform",
-    "applyUrl": "https://go.landed.jobs/yv46m42",
-    "location": "New York City, NY · San Francisco, CA",
-    "locations": [
-      "New York City, NY",
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "senior",
-    "skills": [
-      "Snowflake",
-      "dbt",
-      "Modal",
-      "Hex",
-      "CRM architecture",
-      "reverse ETL pipelines"
-    ],
-    "posted": "2026-10-13T21:17:54.794Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$4.7B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:c27d088a-b276-4bf8-90de-0a4421bde649",
-    "companyId": "company_eae8f9a4edd28bb7aeab7956056f67cb",
-    "company": "Reflection",
-    "companyDomain": "reflection.ai",
-    "role": "Member of Technical Staff - Pre-Training Evals Infra",
-    "applyUrl": "https://go.landed.jobs/gt91jyj",
-    "location": "New York City, NY +2",
-    "locations": [
-      "New York City, NY",
-      "San Francisco, CA",
-      "London, UK"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "C++",
-      "Rust",
-      "distributed systems",
-      "APIs"
-    ],
-    "posted": "2026-10-13T17:03:27.962Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$8B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:28372da2-2334-48fa-b813-df4db60b4ce2",
-    "companyId": "company_9b878f9baa905a12f9fc76a14cc356a0",
-    "company": "RunwayML",
-    "companyDomain": "runwayml.com",
-    "role": "Prototype Researcher",
-    "applyUrl": "https://go.landed.jobs/9cn845l",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Seattle, WA",
-      "New York City, NY",
-      "San Francisco, CA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "research_science",
-    "level": "",
-    "skills": [
-      "agentic systems"
-    ],
-    "posted": "2026-10-12T16:01:06.580Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$5.3B valuation",
-      "Series D"
-    ]
-  },
-  {
-    "dedupeKey": "job:229f9eee-e684-4a06-a772-975cb5cdf534",
-    "companyId": "company_d4fa0291aa38d380e0c50edb67769b07",
-    "company": "Physical Intelligence",
-    "companyDomain": "physicalintelligence.company",
-    "role": "ML Engineer, Platform",
-    "applyUrl": "https://go.landed.jobs/c8nhqaa",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "senior",
-    "skills": [
-      "fine-tuning",
-      "distributed systems",
-      "Python"
-    ],
-    "posted": "2026-10-09T21:19:22.210Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$5.6B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:26682a85-c60b-4db4-b69a-6aea6dc3611e",
-    "companyId": "company_7ca93203f861d33d61adac036629d089",
-    "company": "Cognition",
-    "companyDomain": "cognition.ai",
-    "role": "Research Engineer, Safety & Alignment",
-    "applyUrl": "https://go.landed.jobs/n4vrwrv",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "senior",
-    "skills": [
-      "evaluations and red-teaming",
-      "alignment methods",
-      "interpretability"
-    ],
-    "posted": "2026-10-09T13:44:58.399Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$26B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:ba1f16b5-97aa-47c7-9055-623686ae3650",
-    "companyId": "company_7ca93203f861d33d61adac036629d089",
-    "company": "Cognition",
-    "companyDomain": "cognition.ai",
-    "role": "Head of Safety",
-    "applyUrl": "https://go.landed.jobs/lr1vtl1",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "director",
-    "skills": [
-      "safety or alignment work",
-      "evaluations and red-teaming program",
-      "deployment policies"
-    ],
-    "posted": "2026-10-09T13:40:37.073Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$26B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:f7eaea47-5fd1-4cba-b356-075646df9e20",
-    "companyId": "company_d4fa0291aa38d380e0c50edb67769b07",
-    "company": "Physical Intelligence",
-    "companyDomain": "physicalintelligence.company",
-    "role": "ML Infra Engineer, Platform",
-    "applyUrl": "https://go.landed.jobs/ak27iqh",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "senior",
-    "skills": [
-      "Kubernetes",
-      "observability",
-      "AWS",
-      "distributed systems",
-      "containerization",
-      "Terraform"
-    ],
-    "posted": "2026-10-09T04:47:41.561Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$5.6B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:a660df0b-bccd-4ada-b759-c416f0770c8e",
-    "companyId": "company_42a8f1d1188c17e31fe4eb6100983cc5",
-    "company": "Modal",
-    "companyDomain": "modal.com",
-    "role": "Member of Technical Staff - Inference Runtime",
-    "applyUrl": "https://go.landed.jobs/0qae07e",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "",
-    "skills": [
-      "Rust",
-      "Go",
-      "gVisor",
-      "Linux",
-      "containers",
-      "filesystems",
-      "storage",
-      "GPU drivers",
-      "distributed systems",
-      "RDMA",
-      "EROFIS",
-      "FUSE"
-    ],
-    "posted": "2026-10-05T19:23:58.973Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$4.7B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:fdf1586a-1009-440b-83a4-e920a79c7ec8",
-    "companyId": "company_d4fa0291aa38d380e0c50edb67769b07",
-    "company": "Physical Intelligence",
-    "companyDomain": "physicalintelligence.company",
-    "role": "Software Engineer, Robot Interfaces",
-    "applyUrl": "https://go.landed.jobs/20dsvtt",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "",
-    "skills": [
-      "Python",
-      "TypeScript",
-      "React",
-      "Postgres",
-      "Kubernetes"
-    ],
-    "posted": "2026-09-24T16:42:57.437Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$5.6B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:85374d16-562f-42fc-af3f-3d583d99f805",
-    "companyId": "company_9b878f9baa905a12f9fc76a14cc356a0",
-    "company": "RunwayML",
-    "companyDomain": "runwayml.com",
-    "role": "Sr./Staff Product Designer",
-    "applyUrl": "https://go.landed.jobs/xszjkx3",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Remote"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "design_research",
-    "level": "staff",
-    "skills": [
-      "designing flows, prototypes and high-fidelity UI's for web products",
-      "strong visual design skills",
-      "modern web technologies",
-      "web interactions",
-      "usability standards",
-      "functional prototypes using AI tools (Claude Code, Cursor, etc.)",
-      "video/audio editing",
-      "icon/typography design",
-      "Illustration"
-    ],
-    "posted": "2026-09-24T14:30:03.095Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$5.3B valuation",
-      "Series D"
-    ]
-  },
-  {
-    "dedupeKey": "job:1d953750-c6ed-454f-88e9-fc82f91a9bf8",
-    "companyId": "company_7ca93203f861d33d61adac036629d089",
-    "company": "Cognition",
-    "companyDomain": "cognition.ai",
-    "role": "GTM Systems Engineer",
-    "applyUrl": "https://go.landed.jobs/ablhwjp",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "",
-    "skills": [
-      "CRM",
-      "Salesforce",
-      "HubSpot",
-      "SQL",
-      "Snowflake",
-      "BigQuery",
-      "APIs",
-      "Zapier",
-      "Workato",
-      "Tray.io",
-      "Python",
-      "JavaScript"
-    ],
-    "posted": "2026-09-22T23:14:30.135Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$26B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:ac732d8d-8ecd-498f-ba34-768e4a23baa9",
-    "companyId": "company_ae1f45a5b387e18db0a15c185f48960f",
-    "company": "Hugging Face",
-    "companyDomain": "huggingface.co",
-    "role": "Senior Open-Source Python Engineer, ML Developer Tools - US Remote",
-    "applyUrl": "https://go.landed.jobs/lqfkhw2",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "ai_machine_learning",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "TypeScript",
-      "JavaScript",
-      "React"
-    ],
-    "posted": "2026-09-21T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Open Source 50",
-      "$4.5B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:bc8c25e6-73bc-4ddd-ae8a-87e84c546f53",
-    "companyId": "company_eae8f9a4edd28bb7aeab7956056f67cb",
-    "company": "Reflection",
-    "companyDomain": "reflection.ai",
-    "role": "MTS, Technology & Security Engineering",
-    "applyUrl": "https://go.landed.jobs/n6g85bq",
-    "location": "New York City, NY · San Francisco, CA",
-    "locations": [
-      "New York City, NY",
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "security",
-    "level": "senior",
-    "skills": [
-      "Linux",
-      "macOS",
-      "NVIDIA GPUs",
-      "Kubernetes",
-      "container isolation",
-      "SOC 2",
-      "FedRAMP",
-      "NIST CSF"
-    ],
-    "posted": "2026-09-18T14:32:40.475Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$8B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:7cc8d2c6-b8e6-468a-875b-ee687d931b2a",
-    "companyId": "company_c9b8cc0567bdff209e82ef4045442161",
-    "company": "Midjourney",
-    "companyDomain": "midjourney.com",
-    "role": "Senior Machine Learning Engineer (Clinical Team)",
-    "applyUrl": "https://go.landed.jobs/elhdcp2",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "senior",
-    "skills": [
-      "image segmentation"
-    ],
-    "posted": "2026-09-18T00:17:33.750Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:2064463a-822a-4cd2-b67a-a7a82d080977",
-    "companyId": "company_7ca93203f861d33d61adac036629d089",
-    "company": "Cognition",
-    "companyDomain": "cognition.ai",
-    "role": "Network Engineer",
-    "applyUrl": "https://go.landed.jobs/8nyg9ux",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "security",
-    "level": "senior",
-    "skills": [
-      "VLANs, LACP, OSPF, BGP, VRFs, QoS",
-      "network performance monitoring, telemetry, alerting, and analytics"
-    ],
-    "posted": "2026-09-16T00:16:06.280Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$26B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:33b1b4a5-d9cc-47b1-8d31-4f279589e5b2",
-    "companyId": "company_c9b8cc0567bdff209e82ef4045442161",
-    "company": "Midjourney",
-    "companyDomain": "midjourney.com",
-    "role": "Hardware Physicist",
-    "applyUrl": "https://go.landed.jobs/ug01s05",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "research_science",
-    "level": "",
-    "skills": [
-      "experimental quantum physics",
-      "laser-based optical measurements",
-      "optics",
-      "optoelectronics",
-      "photodetectors",
-      "optical fibers"
-    ],
-    "posted": "2026-09-07T23:08:13.792Z",
-    "companyTier": "U",
-    "companyBadges": []
   }
 ]
