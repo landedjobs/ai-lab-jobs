@@ -1,5 +1,579 @@
 [
   {
+    "dedupeKey": "job:439dc0d8-dd4d-49de-9d7f-e77dfc665701",
+    "companyId": "company_d318762d9a7b1ecbb23619b165e3fabe",
+    "company": "Anthropic",
+    "companyDomain": "anthropic.com",
+    "role": "Manager, Applied AI, Beneficial Deployments (Global Education & Economic Mobility)",
+    "applyUrl": "https://www.landed.jobs/jobs/439dc0d8-dd4d-49de-9d7f-e77dfc665701?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3A439dc0d8-dd4d-49de-9d7f-e77dfc665701",
+    "location": "San Francisco, CA +2",
+    "locations": [
+      "San Francisco, CA",
+      "New York City, NY",
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "director",
+    "skills": [],
+    "posted": "2026-12-15T00:09:46.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$965B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:842dee2b-a4cc-4642-ad39-49c6bfd9fec6",
+    "companyId": "company_9443de2e1010fe6ee34f4c6b39ca2846",
+    "company": "Harvey",
+    "companyDomain": "harvey.ai",
+    "role": "Senior Product Designer",
+    "applyUrl": "https://www.landed.jobs/jobs/842dee2b-a4cc-4642-ad39-49c6bfd9fec6?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3A842dee2b-a4cc-4642-ad39-49c6bfd9fec6",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "design_research",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-14T23:38:26.640Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$11B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:bb904e3c-eaaf-4232-8b74-30d9141479e8",
+    "companyId": "company_9443de2e1010fe6ee34f4c6b39ca2846",
+    "company": "Harvey",
+    "companyDomain": "harvey.ai",
+    "role": "Senior Product Designer",
+    "applyUrl": "https://www.landed.jobs/jobs/bb904e3c-eaaf-4232-8b74-30d9141479e8?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3Abb904e3c-eaaf-4232-8b74-30d9141479e8",
+    "location": "New York City, NY",
+    "locations": [
+      "New York City, NY"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "design_research",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-14T23:25:20.692Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$11B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:8af5bc31-ae9b-4c6a-bc31-9be50d8f00f6",
+    "companyId": "company_7a8569f91687be20e65aff29922faa5d",
+    "company": "Fireworks AI",
+    "companyDomain": "fireworks.ai",
+    "role": "Member of Technical Staff, Developer Infrastructure",
+    "applyUrl": "https://www.landed.jobs/jobs/8af5bc31-ae9b-4c6a-bc31-9be50d8f00f6?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3A8af5bc31-ae9b-4c6a-bc31-9be50d8f00f6",
+    "location": "San Mateo, CA · New York City, NY",
+    "locations": [
+      "San Mateo, CA",
+      "New York City, NY"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "PyTorch",
+      "CI/CD",
+      "Python",
+      "Go",
+      "Rust",
+      "distributed systems",
+      "observability",
+      "Kubernetes",
+      "Containers",
+      "Terraform"
+    ],
+    "posted": "2026-12-14T22:35:39.877Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$17.5B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:4737af8f-e31c-4d84-a1fd-fcda9bdc3986",
+    "companyId": "company_505aadec12321d72d448e7366c49ab96",
+    "company": "Databricks",
+    "companyDomain": "databricks.com",
+    "role": "Manager, Field Engineering - Retail",
+    "applyUrl": "https://www.landed.jobs/jobs/4737af8f-e31c-4d84-a1fd-fcda9bdc3986?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3A4737af8f-e31c-4d84-a1fd-fcda9bdc3986",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US",
+      "California, CA"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "mid",
+    "skills": [
+      "Databricks"
+    ],
+    "posted": "2026-12-14T22:15:44.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$190B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:a12e26c7-6394-432a-bbb3-c5cce9d4af72",
+    "companyId": "company_505aadec12321d72d448e7366c49ab96",
+    "company": "Databricks",
+    "companyDomain": "databricks.com",
+    "role": "AI Engineer – Forward Deployed Engineering (AI FDE)",
+    "applyUrl": "https://www.landed.jobs/jobs/a12e26c7-6394-432a-bbb3-c5cce9d4af72?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3Aa12e26c7-6394-432a-bbb3-c5cce9d4af72",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US",
+      "California, CA"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "ai_machine_learning",
+    "level": "",
+    "skills": [
+      "LLM",
+      "RAG",
+      "fine-tuning",
+      "PyTorch",
+      "AWS",
+      "Azure",
+      "Spark",
+      "Databricks"
+    ],
+    "posted": "2026-12-14T21:42:19.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$190B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:4cd54759-5fab-4b1a-910a-1533027f9c16",
+    "companyId": "company_e2d214894af79bc48397ee7d0a069db1",
+    "company": "ElevenLabs",
+    "companyDomain": "elevenlabs.io",
+    "role": "Safety Engineer (Backend Leaning)",
+    "applyUrl": "https://www.landed.jobs/jobs/4cd54759-5fab-4b1a-910a-1533027f9c16?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3A4cd54759-5fab-4b1a-910a-1533027f9c16",
+    "location": "🌐 Remote (UK, US, Poland)",
+    "locations": [
+      "UK",
+      "Dublin, Ireland",
+      "Spain",
+      "Hungary",
+      "New York City, NY",
+      "Poland",
+      "Warsaw, Poland",
+      "Zürich, Switzerland"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "Python",
+      "distributed systems",
+      "LLM",
+      "AI agents",
+      "AWS",
+      "Kubernetes",
+      "Docker",
+      "CI/CD",
+      "observability",
+      "React",
+      "Redis",
+      "Kafka"
+    ],
+    "posted": "2026-12-14T21:19:39.611Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$11B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:1f417303-bb9f-48a7-a7f3-9372320927be",
+    "companyId": "company_360220ea93a91c899b62cb937583292e",
+    "company": "Scale AI",
+    "companyDomain": "scale.com",
+    "role": "Senior Engineering Manager, Security Foundations",
+    "applyUrl": "https://www.landed.jobs/jobs/1f417303-bb9f-48a7-a7f3-9372320927be?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3A1f417303-bb9f-48a7-a7f3-9372320927be",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "security",
+    "level": "senior",
+    "skills": [
+      "AI agents",
+      "Terraform",
+      "Kubernetes",
+      "Python",
+      "TypeScript",
+      "Go",
+      "LLMs"
+    ],
+    "posted": "2026-12-14T19:47:02.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "YC S16",
+      "$29B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:5733b39a-ca8c-4968-874a-8521ddc23298",
+    "companyId": "company_bb438e1309fd5686c78f3282ad4de532",
+    "company": "OpenAI",
+    "companyDomain": "openai.com",
+    "role": "Deployment Lead, Physical Engineering",
+    "applyUrl": "https://www.landed.jobs/jobs/5733b39a-ca8c-4968-874a-8521ddc23298?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3A5733b39a-ca8c-4968-874a-8521ddc23298",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-14T19:23:41.194Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$852B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:df666a99-6ca6-4c39-87b1-21479023c22b",
+    "companyId": "company_bb438e1309fd5686c78f3282ad4de532",
+    "company": "OpenAI",
+    "companyDomain": "openai.com",
+    "role": "Founding Engineer, Verticals",
+    "applyUrl": "https://www.landed.jobs/jobs/df666a99-6ca6-4c39-87b1-21479023c22b?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3Adf666a99-6ca6-4c39-87b1-21479023c22b",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "senior",
+    "skills": [
+      "go"
+    ],
+    "posted": "2026-12-14T19:22:59.016Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$852B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:76cb12cb-e2ca-4064-bfbd-270124128f8a",
+    "companyId": "company_bb438e1309fd5686c78f3282ad4de532",
+    "company": "OpenAI",
+    "companyDomain": "openai.com",
+    "role": "Deployment Lead, Cyber",
+    "applyUrl": "https://www.landed.jobs/jobs/76cb12cb-e2ca-4064-bfbd-270124128f8a?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3A76cb12cb-e2ca-4064-bfbd-270124128f8a",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "Go"
+    ],
+    "posted": "2026-12-14T19:22:01.426Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$852B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:03347116-49ce-413d-97c1-d99b9be5d01a",
+    "companyId": "company_c14044aac3dab91fd1d4b258036f0ad9",
+    "company": "Mistral",
+    "companyDomain": "mistral.ai",
+    "role": "Applied Scientist (Internship)",
+    "applyUrl": "https://www.landed.jobs/jobs/03347116-49ce-413d-97c1-d99b9be5d01a?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3A03347116-49ce-413d-97c1-d99b9be5d01a",
+    "location": "San Francisco, CA +2",
+    "locations": [
+      "San Francisco, CA",
+      "Palo Alto, CA",
+      "New York City, NY"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "intern",
+    "skills": [
+      "PyTorch",
+      "Python"
+    ],
+    "posted": "2026-12-14T18:19:06.996Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$13.8B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:a2f00d2f-f606-49af-b7c2-4d18e5251f80",
+    "companyId": "company_9443de2e1010fe6ee34f4c6b39ca2846",
+    "company": "Harvey",
+    "companyDomain": "harvey.ai",
+    "role": "Legal Engineering Manager, In-House (Corporate)",
+    "applyUrl": "https://www.landed.jobs/jobs/a2f00d2f-f606-49af-b7c2-4d18e5251f80?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3Aa2f00d2f-f606-49af-b7c2-4d18e5251f80",
+    "location": "San Francisco, CA · New York City, NY",
+    "locations": [
+      "San Francisco, CA",
+      "New York City, NY"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "go"
+    ],
+    "posted": "2026-12-14T17:36:42.035Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$11B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:27b02d2f-edde-40ff-b873-e6dfcf4e320a",
+    "companyId": "company_9443de2e1010fe6ee34f4c6b39ca2846",
+    "company": "Harvey",
+    "companyDomain": "harvey.ai",
+    "role": "Staff Software Engineer, Applied AI",
+    "applyUrl": "https://www.landed.jobs/jobs/27b02d2f-edde-40ff-b873-e6dfcf4e320a?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3A27b02d2f-edde-40ff-b873-e6dfcf4e320a",
+    "location": "New York City, NY",
+    "locations": [
+      "New York City, NY"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "staff",
+    "skills": [
+      "agentic workflows",
+      "Python",
+      "TypeScript",
+      "React",
+      "LLM"
+    ],
+    "posted": "2026-12-14T17:33:07.241Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$11B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:c4548867-d3e9-4900-842c-ff3017856640",
+    "companyId": "company_42a8f1d1188c17e31fe4eb6100983cc5",
+    "company": "Modal",
+    "companyDomain": "modal.com",
+    "role": "Head of IT",
+    "applyUrl": "https://www.landed.jobs/jobs/c4548867-d3e9-4900-842c-ff3017856640?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3Ac4548867-d3e9-4900-842c-ff3017856640",
+    "location": "New York City, NY",
+    "locations": [
+      "New York City, NY"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "security",
+    "level": "director",
+    "skills": [
+      "identity and access",
+      "devices",
+      "internal systems",
+      "SaaS applications",
+      "IT operations",
+      "APIs",
+      "scripting",
+      "automation",
+      "system integrations",
+      "employee lifecycle and access-management workflows"
+    ],
+    "posted": "2026-12-14T17:16:35.932Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$4.7B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:b93d82e7-d655-4ef3-958c-ae2a8150c003",
+    "companyId": "company_bb438e1309fd5686c78f3282ad4de532",
+    "company": "OpenAI",
+    "companyDomain": "openai.com",
+    "role": "Forward Deployed Engineer (FDE), Physical Engineering - SF",
+    "applyUrl": "https://www.landed.jobs/jobs/b93d82e7-d655-4ef3-958c-ae2a8150c003?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3Ab93d82e7-d655-4ef3-958c-ae2a8150c003",
+    "location": "New York City, NY · San Francisco, CA",
+    "locations": [
+      "New York City, NY",
+      "San Francisco, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "go",
+      "LLMs"
+    ],
+    "posted": "2026-12-14T16:42:04.222Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$852B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:179ae979-afdb-4b9c-a2d7-0ab677960cc8",
+    "companyId": "company_bb438e1309fd5686c78f3282ad4de532",
+    "company": "OpenAI",
+    "companyDomain": "openai.com",
+    "role": "Forward Deployed Engineer (FDE), Physical Engineering - NYC",
+    "applyUrl": "https://www.landed.jobs/jobs/179ae979-afdb-4b9c-a2d7-0ab677960cc8?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3A179ae979-afdb-4b9c-a2d7-0ab677960cc8",
+    "location": "New York City, NY · San Francisco, CA",
+    "locations": [
+      "New York City, NY",
+      "San Francisco, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "go",
+      "LLMs"
+    ],
+    "posted": "2026-12-14T16:41:49.336Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$852B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:96c6f9f8-7b00-4e68-b8bb-0088845de94e",
+    "companyId": "company_d318762d9a7b1ecbb23619b165e3fabe",
+    "company": "Anthropic",
+    "companyDomain": "anthropic.com",
+    "role": "Staff+ Research Engineer, RL Data",
+    "applyUrl": "https://www.landed.jobs/jobs/96c6f9f8-7b00-4e68-b8bb-0088845de94e?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3A96c6f9f8-7b00-4e68-b8bb-0088845de94e",
+    "location": "San Francisco, CA · US",
+    "locations": [
+      "San Francisco, CA",
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "staff",
+    "skills": [
+      "large language models"
+    ],
+    "posted": "2026-12-14T14:59:08.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$965B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:1083a6ec-0622-4ef7-b23d-b946f1fbd9ee",
+    "companyId": "company_505aadec12321d72d448e7366c49ab96",
+    "company": "Databricks",
+    "companyDomain": "databricks.com",
+    "role": "Director, Field Engineering – CustomerLake (AMER)",
+    "applyUrl": "https://www.landed.jobs/jobs/1083a6ec-0622-4ef7-b23d-b946f1fbd9ee?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3A1083a6ec-0622-4ef7-b23d-b946f1fbd9ee",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US",
+      "California, CA"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "director",
+    "skills": [
+      "go",
+      "Databricks",
+      "SQL",
+      "AWS",
+      "Azure"
+    ],
+    "posted": "2026-12-14T01:39:54.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$190B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:3076719f-c92d-49f4-91ab-7ae0afd83e96",
+    "companyId": "company_cf0f4f756728eba78dd85d7cf3358e9d",
+    "company": "Perplexity",
+    "companyDomain": "perplexity.ai",
+    "role": "Member of Technical Staff (Application Security Engineer)",
+    "applyUrl": "https://www.landed.jobs/jobs/3076719f-c92d-49f4-91ab-7ae0afd83e96?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3A3076719f-c92d-49f4-91ab-7ae0afd83e96",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "San Francisco, CA",
+      "US",
+      "London, UK",
+      "Belgrade, Serbia",
+      "New York City, NY"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "security",
+    "level": "senior",
+    "skills": [
+      "threat modeling",
+      "CI/CD",
+      "penetration testing",
+      "Python",
+      "JavaScript",
+      "Java",
+      "Go"
+    ],
+    "posted": "2026-12-13T19:43:19.572Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$18B valuation"
+    ]
+  },
+  {
     "dedupeKey": "job:7cb303ed-6b0d-4f4f-a48e-e32458f9266c",
     "companyId": "company_1411e994b70efbb47875c9e3174a2954",
     "company": "NVIDIA",
@@ -25,82 +599,6 @@
     "companyBadges": [
       "TrueUp Power 50",
       "$4.9T valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:33bb502a-a271-468b-8dce-88e750aa3afa",
-    "companyId": "company_bb438e1309fd5686c78f3282ad4de532",
-    "company": "OpenAI",
-    "companyDomain": "openai.com",
-    "role": "Head of Design, Enterprise Verticals",
-    "applyUrl": "https://www.landed.jobs/jobs/33bb502a-a271-468b-8dce-88e750aa3afa?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3A33bb502a-a271-468b-8dce-88e750aa3afa",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "design_research",
-    "level": "director",
-    "skills": [],
-    "posted": "2026-12-11T22:47:13.271Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$852B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:c7ba3a94-20d7-405b-bff2-affaca5f856b",
-    "companyId": "company_bb438e1309fd5686c78f3282ad4de532",
-    "company": "OpenAI",
-    "companyDomain": "openai.com",
-    "role": "Engineering Manager, People Innovation Labs",
-    "applyUrl": "https://www.landed.jobs/jobs/c7ba3a94-20d7-405b-bff2-affaca5f856b?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3Ac7ba3a94-20d7-405b-bff2-affaca5f856b",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "",
-    "skills": [
-      "AI agents"
-    ],
-    "posted": "2026-12-11T22:24:05.826Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$852B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:43a81bd0-3154-4c34-89ce-3362d61e68ce",
-    "companyId": "company_bb438e1309fd5686c78f3282ad4de532",
-    "company": "OpenAI",
-    "companyDomain": "openai.com",
-    "role": "Software Engineer, Workplace Systems",
-    "applyUrl": "https://www.landed.jobs/jobs/43a81bd0-3154-4c34-89ce-3362d61e68ce?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3A43a81bd0-3154-4c34-89ce-3362d61e68ce",
-    "location": "Mountain View, CA · San Francisco, CA",
-    "locations": [
-      "Mountain View, CA",
-      "San Francisco, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "",
-    "skills": [
-      "Python",
-      "agentic workflows",
-      "observability"
-    ],
-    "posted": "2026-12-11T20:03:19.185Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$852B valuation"
     ]
   },
   {
@@ -155,31 +653,6 @@
     "companyBadges": [
       "TrueUp Hot 200",
       "$8.3B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:cb69e1b1-96bb-44ea-90b0-3e2b237cad86",
-    "companyId": "company_bb438e1309fd5686c78f3282ad4de532",
-    "company": "OpenAI",
-    "companyDomain": "openai.com",
-    "role": "Product Manager | ChatGPT Mobile & Ecosystem",
-    "applyUrl": "https://www.landed.jobs/jobs/cb69e1b1-96bb-44ea-90b0-3e2b237cad86?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3Acb69e1b1-96bb-44ea-90b0-3e2b237cad86",
-    "location": "Seattle, WA",
-    "locations": [
-      "Seattle, WA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "product_management",
-    "level": "",
-    "skills": [
-      "product strategy"
-    ],
-    "posted": "2026-12-11T18:20:47.294Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$852B valuation"
     ]
   },
   {
@@ -406,29 +879,6 @@
     "companyBadges": [
       "TrueUp Power 50",
       "$4.9T valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:63ed8663-00ec-49c8-87e0-0f73d94ef57a",
-    "companyId": "company_bb438e1309fd5686c78f3282ad4de532",
-    "company": "OpenAI",
-    "companyDomain": "openai.com",
-    "role": "Research Lead, Jailbreak Robustness",
-    "applyUrl": "https://www.landed.jobs/jobs/63ed8663-00ec-49c8-87e0-0f73d94ef57a?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3A63ed8663-00ec-49c8-87e0-0f73d94ef57a",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "research_science",
-    "level": "staff",
-    "skills": [],
-    "posted": "2026-12-10T18:51:38.558Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$852B valuation"
     ]
   },
   {
@@ -685,145 +1135,6 @@
     ]
   },
   {
-    "dedupeKey": "job:fbe36422-5379-4b77-8033-b3d800ac3b20",
-    "companyId": "company_505aadec12321d72d448e7366c49ab96",
-    "company": "Databricks",
-    "companyDomain": "databricks.com",
-    "role": "Senior Engineering Manager - Managed Tables",
-    "applyUrl": "https://www.landed.jobs/jobs/fbe36422-5379-4b77-8033-b3d800ac3b20?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3Afbe36422-5379-4b77-8033-b3d800ac3b20",
-    "location": "Sunnyvale, CA · San Francisco, CA",
-    "locations": [
-      "Sunnyvale, CA",
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "director",
-    "skills": [
-      "Databricks",
-      "distributed systems"
-    ],
-    "posted": "2026-12-09T18:10:55.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$190B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:055bf344-d0b9-41a8-994f-29306f8267b5",
-    "companyId": "company_d318762d9a7b1ecbb23619b165e3fabe",
-    "company": "Anthropic",
-    "companyDomain": "anthropic.com",
-    "role": "Research Engineer / Scientist, Pretraining Alignment",
-    "applyUrl": "https://www.landed.jobs/jobs/055bf344-d0b9-41a8-994f-29306f8267b5?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3A055bf344-d0b9-41a8-994f-29306f8267b5",
-    "location": "New York City, NY +3",
-    "locations": [
-      "New York City, NY",
-      "San Francisco, CA",
-      "Seattle, WA",
-      "US"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "research_science",
-    "level": "",
-    "skills": [],
-    "posted": "2026-12-09T00:30:24.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$965B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:32cd6414-79dd-4783-985e-441b6e2ea7ab",
-    "companyId": "company_505aadec12321d72d448e7366c49ab96",
-    "company": "Databricks",
-    "companyDomain": "databricks.com",
-    "role": "AVP, Field Engineering",
-    "applyUrl": "https://www.landed.jobs/jobs/32cd6414-79dd-4783-985e-441b6e2ea7ab?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3A32cd6414-79dd-4783-985e-441b6e2ea7ab",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US",
-      "California, CA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "vp",
-    "skills": [
-      "Databricks"
-    ],
-    "posted": "2026-12-08T22:33:42.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$190B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:330220a6-a886-42f0-a2b5-fd10ec55b680",
-    "companyId": "company_d318762d9a7b1ecbb23619b165e3fabe",
-    "company": "Anthropic",
-    "companyDomain": "anthropic.com",
-    "role": "Web Designer",
-    "applyUrl": "https://www.landed.jobs/jobs/330220a6-a886-42f0-a2b5-fd10ec55b680?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3A330220a6-a886-42f0-a2b5-fd10ec55b680",
-    "location": "San Francisco, CA +2",
-    "locations": [
-      "San Francisco, CA",
-      "New York City, NY",
-      "US"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "design_research",
-    "level": "",
-    "skills": [
-      "A/B testing",
-      "JavaScript"
-    ],
-    "posted": "2026-12-08T22:29:09.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$965B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:d400a42f-e560-429c-ac76-ec60e60f82ee",
-    "companyId": "company_505aadec12321d72d448e7366c49ab96",
-    "company": "Databricks",
-    "companyDomain": "databricks.com",
-    "role": "Solutions Architect - Public Sector (SLED)",
-    "applyUrl": "https://www.landed.jobs/jobs/d400a42f-e560-429c-ac76-ec60e60f82ee?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3Ad400a42f-e560-429c-ac76-ec60e60f82ee",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Austin, TX",
-      "Philadelphia, PA",
-      "Texas, TX"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "",
-    "skills": [
-      "Databricks",
-      "Python",
-      "SQL",
-      "AWS",
-      "Azure",
-      "Snowflake"
-    ],
-    "posted": "2026-12-08T19:43:27.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$190B valuation"
-    ]
-  },
-  {
     "dedupeKey": "job:652a8baf-eedb-4d35-9894-27c3096387e3",
     "companyId": "company_c14044aac3dab91fd1d4b258036f0ad9",
     "company": "Mistral",
@@ -933,113 +1244,6 @@
     "companyBadges": [
       "TrueUp Hot 200",
       "$8.3B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:d5363c2f-712a-489a-99dc-e15a1af81aae",
-    "companyId": "company_9443de2e1010fe6ee34f4c6b39ca2846",
-    "company": "Harvey",
-    "companyDomain": "harvey.ai",
-    "role": "Staff Product Security Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/d5363c2f-712a-489a-99dc-e15a1af81aae?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3Ad5363c2f-712a-489a-99dc-e15a1af81aae",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "security",
-    "level": "staff",
-    "skills": [
-      "LLM"
-    ],
-    "posted": "2026-12-07T01:44:04.145Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$11B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:7b91c318-4f9c-4300-a2d3-65eddfcbca03",
-    "companyId": "company_9443de2e1010fe6ee34f4c6b39ca2846",
-    "company": "Harvey",
-    "companyDomain": "harvey.ai",
-    "role": "Staff Infrastructure Security Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/7b91c318-4f9c-4300-a2d3-65eddfcbca03?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3A7b91c318-4f9c-4300-a2d3-65eddfcbca03",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "security",
-    "level": "staff",
-    "skills": [
-      "Security Engineering",
-      "Software Engineering",
-      "cloud environments (AWS, Azure, or Google Cloud)",
-      "IaC"
-    ],
-    "posted": "2026-12-07T01:36:56.269Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$11B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:e614b762-74cb-4513-a8c5-dc106cec10a7",
-    "companyId": "company_9443de2e1010fe6ee34f4c6b39ca2846",
-    "company": "Harvey",
-    "companyDomain": "harvey.ai",
-    "role": "Staff Infrastructure Security Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/e614b762-74cb-4513-a8c5-dc106cec10a7?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3Ae614b762-74cb-4513-a8c5-dc106cec10a7",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "security",
-    "level": "staff",
-    "skills": [
-      "Security Engineering",
-      "Software Engineering",
-      "cloud environments (AWS, Azure, or Google Cloud)",
-      "IaC"
-    ],
-    "posted": "2026-12-07T01:36:51.761Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$11B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:d24d3feb-481e-4e60-b402-5a1209be89fb",
-    "companyId": "company_9443de2e1010fe6ee34f4c6b39ca2846",
-    "company": "Harvey",
-    "companyDomain": "harvey.ai",
-    "role": "Senior Product Security Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/d24d3feb-481e-4e60-b402-5a1209be89fb?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3Ad24d3feb-481e-4e60-b402-5a1209be89fb",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "security",
-    "level": "senior",
-    "skills": [
-      "offensive security",
-      "LLM"
-    ],
-    "posted": "2026-12-06T23:32:30.353Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$11B valuation"
     ]
   },
   {
@@ -1331,37 +1535,6 @@
     "companyBadges": [
       "TrueUp Hot 200",
       "$13.8B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:9ca2e72e-8a0f-40ce-9b96-d684c21104de",
-    "companyId": "company_cf0f4f756728eba78dd85d7cf3358e9d",
-    "company": "Perplexity",
-    "companyDomain": "perplexity.ai",
-    "role": "Member of Technical Staff (Software Engineer, Training Infrastructure)",
-    "applyUrl": "https://www.landed.jobs/jobs/9ca2e72e-8a0f-40ce-9b96-d684c21104de?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3A9ca2e72e-8a0f-40ce-9b96-d684c21104de",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "mid",
-    "skills": [
-      "distributed systems",
-      "Python",
-      "Go",
-      "Rust",
-      "C++",
-      "AWS",
-      "Kubernetes"
-    ],
-    "posted": "2026-11-30T05:52:37.011Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$18B valuation"
     ]
   },
   {
@@ -1658,11 +1831,12 @@
     "companyId": "company_f9ac8c9375c2a8bc87c6ff9dee5a884e",
     "company": "Liquid AI",
     "companyDomain": "liquid.ai",
-    "role": "Member of Technical Staff - GPU Inference Engineer",
+    "role": "Member of Technical Staff - GPU Inference",
     "applyUrl": "https://www.landed.jobs/jobs/7509eda4-05c4-4295-aa72-3900c53146ab?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3A7509eda4-05c4-4295-aa72-3900c53146ab",
-    "location": "San Francisco, CA",
+    "location": "San Francisco, CA · Seattle, WA",
     "locations": [
-      "San Francisco, CA"
+      "San Francisco, CA",
+      "Seattle, WA"
     ],
     "remote": "hybrid",
     "region": "us",
@@ -1684,7 +1858,7 @@
     "companyId": "company_f9ac8c9375c2a8bc87c6ff9dee5a884e",
     "company": "Liquid AI",
     "companyDomain": "liquid.ai",
-    "role": "Member of Technical Staff - Product Engineer (Console/API)",
+    "role": "Member of Technical Staff - Product Engineer, Developer Platform",
     "applyUrl": "https://www.landed.jobs/jobs/a1390e6f-8222-4692-bf33-7bbedb42753d?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3Aa1390e6f-8222-4692-bf33-7bbedb42753d",
     "location": "🌐 Remote (US)",
     "locations": [
@@ -1789,6 +1963,71 @@
     "companyBadges": [
       "TrueUp Hot 200",
       "$11B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:d007aa7a-518f-478a-8a3f-72e2d6f06334",
+    "companyId": "company_5517f3bf90ed59056cf38b784e6152d9",
+    "company": "Cohere",
+    "companyDomain": "cohere.com",
+    "role": "Senior Security Operations Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/d007aa7a-518f-478a-8a3f-72e2d6f06334?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3Ad007aa7a-518f-478a-8a3f-72e2d6f06334",
+    "location": "US · Canada",
+    "locations": [
+      "US",
+      "Canada"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "security",
+    "level": "senior",
+    "skills": [
+      "GCP",
+      "AWS",
+      "Azure",
+      "OCI",
+      "Kubernetes",
+      "infrastructure automation",
+      "network segmentation",
+      "system hardening",
+      "container and cloud security concepts",
+      "security observability",
+      "Golang",
+      "Python"
+    ],
+    "posted": "2026-12-14T22:19:50.106Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$6.8B valuation",
+      "Late stage"
+    ]
+  },
+  {
+    "dedupeKey": "job:c49cf597-c688-4963-b2ba-d8878b7bc9e7",
+    "companyId": "company_23034e44fe890ce6816185a58ba8b31b",
+    "company": "Cerebras Systems",
+    "companyDomain": "cerebras.net",
+    "role": "Director / Senior Manager, Reliability Tooling",
+    "applyUrl": "https://www.landed.jobs/jobs/c49cf597-c688-4963-b2ba-d8878b7bc9e7?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3Ac49cf597-c688-4963-b2ba-d8878b7bc9e7",
+    "location": "Sunnyvale, CA",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "director",
+    "skills": [
+      "distributed systems",
+      "observability",
+      "Python",
+      "C++",
+      "LLM"
+    ],
+    "posted": "2026-12-14T21:00:22.731Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Series G"
     ]
   },
   {
@@ -1985,42 +2224,6 @@
     ]
   },
   {
-    "dedupeKey": "job:b6533a3c-45fb-42f9-8ff3-c880be53b284",
-    "companyId": "company_23034e44fe890ce6816185a58ba8b31b",
-    "company": "Cerebras Systems",
-    "companyDomain": "cerebras.net",
-    "role": "Senior Staff AWS Platform Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/b6533a3c-45fb-42f9-8ff3-c880be53b284?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3Ab6533a3c-45fb-42f9-8ff3-c880be53b284",
-    "location": "Sunnyvale, CA · Toronto, Canada",
-    "locations": [
-      "Sunnyvale, CA",
-      "Toronto, Canada"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "staff",
-    "skills": [
-      "AWS",
-      "IAM",
-      "IGA",
-      "authentication",
-      "authorization",
-      "SSO",
-      "MFA",
-      "SAML",
-      "OAuth2",
-      "OIDC",
-      "SCIM",
-      "Terraform"
-    ],
-    "posted": "2026-12-01T21:16:56.182Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Series G"
-    ]
-  },
-  {
     "dedupeKey": "job:e7b58c75-4284-40c4-8e70-e7bd2b1bec7e",
     "companyId": "company_9b878f9baa905a12f9fc76a14cc356a0",
     "company": "RunwayML",
@@ -2201,42 +2404,6 @@
     ]
   },
   {
-    "dedupeKey": "job:4344cab7-0f6e-40b3-b7fa-3820beb31228",
-    "companyId": "company_c14044aac3dab91fd1d4b258036f0ad9",
-    "company": "Mistral",
-    "companyDomain": "mistral.ai",
-    "role": "AI Scientist, Agentic CAD (AI4Engineering)",
-    "applyUrl": "https://www.landed.jobs/jobs/4344cab7-0f6e-40b3-b7fa-3820beb31228?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3A4344cab7-0f6e-40b3-b7fa-3820beb31228",
-    "location": "Paris, France +6",
-    "locations": [
-      "Paris, France",
-      "Palo Alto, CA",
-      "Amsterdam, Netherlands",
-      "Linz, Austria",
-      "Munich, Germany",
-      "London, UK",
-      "Berlin, Germany"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "",
-    "skills": [
-      "LLM development",
-      "Python",
-      "Linux/HPC environments",
-      "agentic systems (tool use, multi-step planning, agent orchestration frameworks)",
-      "reward modeling, RLHF/RLAIF/RLVR, or preference-based training",
-      "CAE or EDA tools (e.g. SolidWorks, CATIA, Fluent, Abaqus, LS-DYNA, STAR-CCM+, Cadence/Synopsys/Siemens EDA tools)"
-    ],
-    "posted": "2026-11-12T12:56:34.167Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$13.8B valuation"
-    ]
-  },
-  {
     "dedupeKey": "job:b10d09a2-8f73-40e6-94ea-a41753a71ef1",
     "companyId": "company_59701967100c6b909073ab0f42364a86",
     "company": "WRITER",
@@ -2318,7 +2485,7 @@
     "companyId": "company_f9ac8c9375c2a8bc87c6ff9dee5a884e",
     "company": "Liquid AI",
     "companyDomain": "liquid.ai",
-    "role": "Member of Technical Staff - Evaluations",
+    "role": "Member of Technical Staff - Post-Training, Evaluations",
     "applyUrl": "https://www.landed.jobs/jobs/04ae1644-7125-4167-9a1f-1d64952a1f43?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3A04ae1644-7125-4167-9a1f-1d64952a1f43",
     "location": "San Francisco, CA",
     "locations": [
@@ -2504,209 +2671,6 @@
     "companyBadges": [
       "$6.8B valuation",
       "Late stage"
-    ]
-  },
-  {
-    "dedupeKey": "job:0fe836db-8e68-46bd-8edb-62b14f578b4e",
-    "companyId": "company_360220ea93a91c899b62cb937583292e",
-    "company": "Scale AI",
-    "companyDomain": "scale.com",
-    "role": "Staff Software Engineer, AI Developer Tooling",
-    "applyUrl": "https://www.landed.jobs/jobs/0fe836db-8e68-46bd-8edb-62b14f578b4e?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3A0fe836db-8e68-46bd-8edb-62b14f578b4e",
-    "location": "San Francisco, CA · New York City, NY",
-    "locations": [
-      "San Francisco, CA",
-      "New York City, NY"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "staff",
-    "skills": [
-      "LLMs",
-      "RLHF",
-      "model evaluation",
-      "continuous integration",
-      "AWS",
-      "distributed systems",
-      "AI agents",
-      "Kubernetes",
-      "Docker",
-      "Terraform",
-      "NodeJS",
-      "NextJS"
-    ],
-    "posted": "2026-11-05T22:26:46.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "YC S16",
-      "$29B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:dbbe51c3-8ea3-4183-ac5a-2064f7be2528",
-    "companyId": "company_7a8569f91687be20e65aff29922faa5d",
-    "company": "Fireworks AI",
-    "companyDomain": "fireworks.ai",
-    "role": "Member of Technical Staff, Data Infrastructure",
-    "applyUrl": "https://www.landed.jobs/jobs/dbbe51c3-8ea3-4183-ac5a-2064f7be2528?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3Adbbe51c3-8ea3-4183-ac5a-2064f7be2528",
-    "location": "San Mateo, CA",
-    "locations": [
-      "San Mateo, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "C/C++",
-      "Rust",
-      "Go",
-      "Python",
-      "Kubernetes",
-      "CSI",
-      "Terraform",
-      "Pulumi",
-      "Ceph",
-      "MinIO",
-      "WEKA",
-      "Lustre"
-    ],
-    "posted": "2026-11-05T16:21:16.402Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$17.5B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:c3870061-6819-4e41-b085-b3bb9a07b114",
-    "companyId": "company_59701967100c6b909073ab0f42364a86",
-    "company": "WRITER",
-    "companyDomain": "writer.com",
-    "role": "AI deployment engineer (East)",
-    "applyUrl": "https://www.landed.jobs/jobs/c3870061-6819-4e41-b085-b3bb9a07b114?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3Ac3870061-6819-4e41-b085-b3bb9a07b114",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "senior",
-    "skills": [
-      "Python"
-    ],
-    "posted": "2026-11-03T23:53:59.146Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "$1.9B valuation",
-      "Series C"
-    ]
-  },
-  {
-    "dedupeKey": "job:c8243950-1bad-4b6d-a378-32c6aa664810",
-    "companyId": "company_59701967100c6b909073ab0f42364a86",
-    "company": "WRITER",
-    "companyDomain": "writer.com",
-    "role": "AI deployment engineer (West)",
-    "applyUrl": "https://www.landed.jobs/jobs/c8243950-1bad-4b6d-a378-32c6aa664810?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3Ac8243950-1bad-4b6d-a378-32c6aa664810",
-    "location": "San Francisco, CA · Seattle, WA",
-    "locations": [
-      "San Francisco, CA",
-      "Seattle, WA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "senior",
-    "skills": [
-      "Python"
-    ],
-    "posted": "2026-11-03T23:52:46.131Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "$1.9B valuation",
-      "Series C"
-    ]
-  },
-  {
-    "dedupeKey": "job:bb82c464-4d59-49a4-b236-2ba8409ff209",
-    "companyId": "company_59701967100c6b909073ab0f42364a86",
-    "company": "WRITER",
-    "companyDomain": "writer.com",
-    "role": "AI transformation lead (East)",
-    "applyUrl": "https://www.landed.jobs/jobs/bb82c464-4d59-49a4-b236-2ba8409ff209?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3Abb82c464-4d59-49a4-b236-2ba8409ff209",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-11-03T23:51:38.211Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "$1.9B valuation",
-      "Series C"
-    ]
-  },
-  {
-    "dedupeKey": "job:d58b5030-a54c-4f0c-9036-8c28ed005fa8",
-    "companyId": "company_eae8f9a4edd28bb7aeab7956056f67cb",
-    "company": "Reflection",
-    "companyDomain": "reflection.ai",
-    "role": "Forward Deployed Engineer - Public Sector",
-    "applyUrl": "https://www.landed.jobs/jobs/d58b5030-a54c-4f0c-9036-8c28ed005fa8?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3Ad58b5030-a54c-4f0c-9036-8c28ed005fa8",
-    "location": "New York City, NY · San Francisco, CA",
-    "locations": [
-      "New York City, NY",
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "staff",
-    "skills": [
-      "agentic systems",
-      "model serving",
-      "Python",
-      "node",
-      "Kubernetes"
-    ],
-    "posted": "2026-11-03T22:52:31.453Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$8B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:d7907470-e280-4518-bdc2-5af572c245e7",
-    "companyId": "company_e2d214894af79bc48397ee7d0a069db1",
-    "company": "ElevenLabs",
-    "companyDomain": "elevenlabs.io",
-    "role": "Full-Stack Engineer (Frontend Leaning) - Studio",
-    "applyUrl": "https://www.landed.jobs/jobs/d7907470-e280-4518-bdc2-5af572c245e7?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3Ad7907470-e280-4518-bdc2-5af572c245e7",
-    "location": "🌐 Remote (UK, US, Poland +1)",
-    "locations": [
-      "Switzerland",
-      "Poland",
-      "UK",
-      "Netherlands"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-11-03T10:59:45.047Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$11B valuation"
     ]
   }
 ]
