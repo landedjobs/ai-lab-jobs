@@ -1,5 +1,140 @@
 [
   {
+    "dedupeKey": "job:24c22202-8ea2-4707-ac4b-5169b6772c1a",
+    "companyId": "company_360220ea93a91c899b62cb937583292e",
+    "company": "Scale AI",
+    "companyDomain": "scale.com",
+    "role": "Strategic Projects Lead, Scientific Superintelligence",
+    "applyUrl": "https://www.landed.jobs/jobs/24c22202-8ea2-4707-ac4b-5169b6772c1a?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3A24c22202-8ea2-4707-ac4b-5169b6772c1a",
+    "location": "San Francisco, CA · New York City, NY",
+    "locations": [
+      "San Francisco, CA",
+      "New York City, NY"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "senior",
+    "skills": [
+      "Python"
+    ],
+    "posted": "2026-12-27T03:50:17.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "YC S16",
+      "$29B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:12b44035-8e6e-47d5-8222-13dc8848596b",
+    "companyId": "company_360220ea93a91c899b62cb937583292e",
+    "company": "Scale AI",
+    "companyDomain": "scale.com",
+    "role": "Strategic Projects Lead, Engineering / Design / Architecture Superintelligence",
+    "applyUrl": "https://www.landed.jobs/jobs/12b44035-8e6e-47d5-8222-13dc8848596b?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3A12b44035-8e6e-47d5-8222-13dc8848596b",
+    "location": "San Francisco, CA · New York City, NY",
+    "locations": [
+      "San Francisco, CA",
+      "New York City, NY"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "senior",
+    "skills": [
+      "Python"
+    ],
+    "posted": "2026-12-27T03:48:05.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "YC S16",
+      "$29B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:2f48a9f6-a9de-48ab-be52-a9be53fdd757",
+    "companyId": "company_1411e994b70efbb47875c9e3174a2954",
+    "company": "NVIDIA",
+    "companyDomain": "nvidia.com",
+    "role": "Senior System Software Engineer - GPU Power Management",
+    "applyUrl": "https://www.landed.jobs/jobs/2f48a9f6-a9de-48ab-be52-a9be53fdd757?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3A2f48a9f6-a9de-48ab-be52-a9be53fdd757",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Santa Clara, CA",
+      "Austin, TX",
+      "Redmond, WA"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-27T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$4.9T valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:404db046-95c1-479e-a75e-8fe1d705218f",
+    "companyId": "company_1411e994b70efbb47875c9e3174a2954",
+    "company": "NVIDIA",
+    "companyDomain": "nvidia.com",
+    "role": "Engineering Manager – EDA Infrastructure",
+    "applyUrl": "https://www.landed.jobs/jobs/404db046-95c1-479e-a75e-8fe1d705218f?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3A404db046-95c1-479e-a75e-8fe1d705218f",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Wa, Ghana",
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-27T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$4.9T valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:ee4149c5-331f-46e4-a0c7-84101e33c6de",
+    "companyId": "company_1411e994b70efbb47875c9e3174a2954",
+    "company": "NVIDIA",
+    "companyDomain": "nvidia.com",
+    "role": "Senior System Software Engineer - Security",
+    "applyUrl": "https://www.landed.jobs/jobs/ee4149c5-331f-46e4-a0c7-84101e33c6de?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3Aee4149c5-331f-46e4-a0c7-84101e33c6de",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "security",
+    "level": "senior",
+    "skills": [
+      "CVSS scoring",
+      "CWE classification",
+      "static analysis",
+      "fuzzing",
+      "software composition analysis",
+      "Python",
+      "server firmware",
+      "systems software",
+      "AI",
+      "Agents"
+    ],
+    "posted": "2026-12-25T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$4.9T valuation"
+    ]
+  },
+  {
     "dedupeKey": "job:5660ca7a-209e-42db-8d45-5f6746827fdb",
     "companyId": "company_3e6e700fce31d895dcc1f80739f15653",
     "company": "Baseten",
@@ -629,84 +764,6 @@
       "Python",
       "CI/CD",
       "Kubernetes"
-    ],
-    "posted": "2026-12-22T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$4.9T valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:53e0900e-bfc0-4d95-9230-67acbdf8ef40",
-    "companyId": "company_1411e994b70efbb47875c9e3174a2954",
-    "company": "NVIDIA",
-    "companyDomain": "nvidia.com",
-    "role": "Director, AI Cybersecurity Policy and Strategy",
-    "applyUrl": "https://www.landed.jobs/jobs/53e0900e-bfc0-4d95-9230-67acbdf8ef40?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3A53e0900e-bfc0-4d95-9230-67acbdf8ef40",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Santa Clara, CA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "security",
-    "level": "director",
-    "skills": [],
-    "posted": "2026-12-22T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$4.9T valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:5975cc8a-7ccb-410f-b123-b92e6c5e88b4",
-    "companyId": "company_1411e994b70efbb47875c9e3174a2954",
-    "company": "NVIDIA",
-    "companyDomain": "nvidia.com",
-    "role": "Senior System Software Engineer - Accelerated Apache Spark",
-    "applyUrl": "https://www.landed.jobs/jobs/5975cc8a-7ccb-410f-b123-b92e6c5e88b4?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3A5975cc8a-7ccb-410f-b123-b92e6c5e88b4",
-    "location": "Santa Clara, CA +2",
-    "locations": [
-      "Santa Clara, CA",
-      "Champaign, IL",
-      "Redmond, WA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "Apache Spark",
-      "GPU accelerated data processing",
-      "AI tools in software development"
-    ],
-    "posted": "2026-12-22T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$4.9T valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:647952e5-bccc-4dee-ba7a-9082e5cfb3ff",
-    "companyId": "company_1411e994b70efbb47875c9e3174a2954",
-    "company": "NVIDIA",
-    "companyDomain": "nvidia.com",
-    "role": "Senior Manager, Infrastructure Engineering",
-    "applyUrl": "https://www.landed.jobs/jobs/647952e5-bccc-4dee-ba7a-9082e5cfb3ff?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3A647952e5-bccc-4dee-ba7a-9082e5cfb3ff",
-    "location": "Santa Clara, CA",
-    "locations": [
-      "Santa Clara, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "LLM",
-      "CI/CD"
     ],
     "posted": "2026-12-22T00:00:00.000Z",
     "companyTier": "A",
@@ -2342,34 +2399,6 @@
     "companyTier": "B",
     "companyBadges": [
       "Series G"
-    ]
-  },
-  {
-    "dedupeKey": "job:f279958b-712c-442d-ad31-f6f07210dc15",
-    "companyId": "company_5f161b35abf21cd7051885f80ec5ddda",
-    "company": "Groq",
-    "companyDomain": "groq.com",
-    "role": "Incident Management and Resilience Lead",
-    "applyUrl": "https://www.landed.jobs/jobs/f279958b-712c-442d-ad31-f6f07210dc15?utm_source=github&utm_medium=referral&utm_campaign=github-ai-lab-jobs&utm_content=job%3Af279958b-712c-442d-ad31-f6f07210dc15",
-    "location": "Dallas, TX +2",
-    "locations": [
-      "Dallas, TX",
-      "San Francisco, CA",
-      "New York City, NY"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "SOC 2",
-      "Kubernetes",
-      "observability"
-    ],
-    "posted": "2026-12-18T16:42:23.223Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series E"
     ]
   },
   {
